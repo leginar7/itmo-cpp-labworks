@@ -1,0 +1,32 @@
+Start testing: Dec 11 12:34 MSK
+----------------------------------------------------------
+1/1 Testing: HamArcCLI.CreateAndExtractAndCompare
+1/1 Test: HamArcCLI.CreateAndExtractAndCompare
+Command: "/Users/temik/Desktop/лабы/оп/labwork4-leginar7/build/tests/hamarc_tests" "--gtest_filter=HamArcCLI.CreateAndExtractAndCompare" "--gtest_also_run_disabled_tests"
+Directory: /Users/temik/Desktop/лабы/оп/labwork4-leginar7/build/tests
+"HamArcCLI.CreateAndExtractAndCompare" start time: Dec 11 12:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/temik/Desktop/лабы/оп/labwork4-leginar7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HamArcCLI.CreateAndExtractAndCompare
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HamArcCLI
+[ RUN      ] HamArcCLI.CreateAndExtractAndCompare
+Create command: "/Users/temik/Desktop/лабы/оп/labwork4-leginar7/build/bin/hamarc" --create --file="/var/folders/b5/_xnldv0j7l545hxpq6xlyzyr0000gn/T/hamarc_test_9626822071669083/archive.haf" "/Users/temik/Desktop/лабы/оп/labwork4-leginar7/tests/resources/BjarneStroustrup.jpg" "/Users/temik/Desktop/лабы/оп/labwork4-leginar7/tests/resources/Book.pdf"
+Return code: 0
+[       OK ] HamArcCLI.CreateAndExtractAndCompare (224 ms)
+[----------] 1 test from HamArcCLI (224 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (224 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Passed.
+"HamArcCLI.CreateAndExtractAndCompare" end time: Dec 11 12:34 MSK
+"HamArcCLI.CreateAndExtractAndCompare" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 11 12:34 MSK

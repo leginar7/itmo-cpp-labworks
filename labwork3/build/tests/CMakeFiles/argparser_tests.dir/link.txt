@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/argparser_tests.dir/argparser_tests.cpp.o -o argparser_tests  ../lib/libargparser.a ../lib/libgtest_main.a ../lib/libgtest.a

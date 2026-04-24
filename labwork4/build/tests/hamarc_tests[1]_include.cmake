@@ -1,0 +1,5 @@
+if(EXISTS "/Users/temik/Desktop/лабы/оп/labwork4-leginar7/build/tests/hamarc_tests[1]_tests.cmake")
+  include("/Users/temik/Desktop/лабы/оп/labwork4-leginar7/build/tests/hamarc_tests[1]_tests.cmake")
+else()
+  add_test(hamarc_tests_NOT_BUILT hamarc_tests_NOT_BUILT)
+endif()

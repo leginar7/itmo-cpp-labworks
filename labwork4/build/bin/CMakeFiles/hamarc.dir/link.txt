@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/hamarc.dir/src/main.cpp.o CMakeFiles/hamarc.dir/src/parser.cpp.o CMakeFiles/hamarc.dir/src/HammingCodec.cpp.o CMakeFiles/hamarc.dir/src/HammingArchive.cpp.o -o hamarc

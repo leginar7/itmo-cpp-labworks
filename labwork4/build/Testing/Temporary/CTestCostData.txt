@@ -1,0 +1,2 @@
+HamArcCLI.CreateAndExtractAndCompare 9 0.0258483
+---

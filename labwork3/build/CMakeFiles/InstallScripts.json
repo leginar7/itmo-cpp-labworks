@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/temik/Desktop/\u043b\u0430\u0431\u044b/\u043e\u043f/labwork3-leginar7/build/cmake_install.cmake",
+		"/Users/temik/Desktop/\u043b\u0430\u0431\u044b/\u043e\u043f/labwork3-leginar7/build/lib/cmake_install.cmake",
+		"/Users/temik/Desktop/\u043b\u0430\u0431\u044b/\u043e\u043f/labwork3-leginar7/build/bin/cmake_install.cmake",
+		"/Users/temik/Desktop/\u043b\u0430\u0431\u044b/\u043e\u043f/labwork3-leginar7/build/tests/cmake_install.cmake",
+		"/Users/temik/Desktop/\u043b\u0430\u0431\u044b/\u043e\u043f/labwork3-leginar7/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/temik/Desktop/\u043b\u0430\u0431\u044b/\u043e\u043f/labwork3-leginar7/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/temik/Desktop/\u043b\u0430\u0431\u044b/\u043e\u043f/labwork3-leginar7/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
